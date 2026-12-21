@@ -1,1 +1,1 @@
-# StudyCompass
+# Study Compass

@@ -1,4 +1,4 @@
-# StudyCompass
+# Study Compass
 
 A desktop study planner developed in C# as my final project for CSC 260 — Object-Oriented Design at Dakota State University. It helps students organize academic tasks, prioritize their work and track study progress.
 
